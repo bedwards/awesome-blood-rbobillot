@@ -326,6 +326,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🎬"
             projects: [
                 Project {
+                    name: "blood-orng"
+                    url: "https://github.com/JalopyMusic/blood-orng"
+                    kind: .Program
+                    about: "Builds VST3 effects and instruments for music programs, and checks that their knobs come back after reopening."
+                },
+                Project {
                     name: "blotion"
                     url: "https://github.com/OxFrancesco/blotion"
                     kind: .Program

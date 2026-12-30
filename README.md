@@ -245,6 +245,7 @@ The status shows the latest result:
 |---|---|---|:---:|
 | **[arteria](https://github.com/regueiroangel/arteria)** | [@regueiroangel](https://github.com/regueiroangel) | 💻 Renders motion graphics from a JSON scene to an MP4 file, without a browser. | ✅ |
 | **[blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp)** | [@ayayaQ](https://github.com/ayayaQ) | 💻 MCP server to arrange and mix songs in FL Studio on Apple Silicon. | ✅ |
+| **[blood-orng](https://github.com/JalopyMusic/blood-orng)** | [@JalopyMusic](https://github.com/JalopyMusic) | 💻 Builds VST3 effects and instruments for music programs, and checks that their knobs come back after reopening. | ➖ |
 | **[bloodbond](https://github.com/irlserver/bloodbond)** | [@irlserver](https://github.com/irlserver) | 💻 Spreads an SRT video stream over several network links, as a rewrite of srtla_send. | ✅ |
 | **[bloodline](https://github.com/evalexpr/bloodline)** | [@evalexpr](https://github.com/evalexpr) | 💻 Replays the history of a Git repository as an animation, as a rewrite of Gource. | ➖ |
 | **[blotion](https://github.com/OxFrancesco/blotion)** | [@OxFrancesco](https://github.com/OxFrancesco) | 💻 Makes videos with code, as an unofficial port of Remotion that needs no browser or graphics card. | [⚠️](https://github.com/rbobillot/awesome-blood/issues/24) |
